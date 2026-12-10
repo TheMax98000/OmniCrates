@@ -12,8 +12,8 @@ on a phone, a `/stop` or a crash in the middle of an animation never give a rewa
 mandatory dependency, no resource pack. `/oc simulate` shows the real odds of a crate before players open it, and
 `/oc import` brings your crates from six other crate plugins.
 
-> **Status:** version 1.0.0: free edition in [Releases](../../releases/latest) (SpigotMC and CurseForge pages
-> coming), full edition on [Payhip](https://payhip.com/b/3Ap1l).
+> **Status:** version 1.0.0: free edition on [SpigotMC](https://www.spigotmc.org/resources/omnicrates-free.141378/)
+> and in [Releases](../../releases/latest) (CurseForge page coming), full edition on [Payhip](https://payhip.com/b/3Ap1l).
 >
 > **Video:** https://youtu.be/vyNMcgn8Cs0
 
