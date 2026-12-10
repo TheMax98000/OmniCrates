@@ -14,6 +14,8 @@ mandatory dependency, no resource pack. `/oc simulate` shows the real odds of a 
 
 > **Status:** version 1.0.0: free edition in [Releases](../../releases/latest) (SpigotMC and CurseForge pages
 > coming), full edition on [Payhip](https://payhip.com/b/3Ap1l).
+>
+> **Video:** https://youtu.be/vyNMcgn8Cs0
 
 ## Editions
 
