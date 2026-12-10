@@ -13,7 +13,8 @@ mandatory dependency, no resource pack. `/oc simulate` shows the real odds of a 
 `/oc import` brings your crates from six other crate plugins.
 
 > **Status:** version 1.0.0: free edition on [SpigotMC](https://www.spigotmc.org/resources/omnicrates-free.141378/)
-> and in [Releases](../../releases/latest) (CurseForge page coming), full edition on [Payhip](https://payhip.com/b/3Ap1l).
+> and [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/omnicrates-free), and in
+> [Releases](../../releases/latest); full edition on [Payhip](https://payhip.com/b/3Ap1l).
 >
 > **Video:** https://youtu.be/vyNMcgn8Cs0
 
